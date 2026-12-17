@@ -3,6 +3,21 @@
 這是一個以「揭露漂綠（Greenwashing）」為主題的互動式專題網頁，透過復古像素（Pixel Art）與系統終端機診斷的視覺風格，帶領使用者拆解企業在行銷與公關包裝下的「綠色濾鏡」，並提供查證工具與反漂綠角色測驗。
 * **網站連結：**[漂綠](https://codepen.io/ChewyChloe/full/azBLpPx)
 
+<!-- readme-screenshots:start -->
+## 畫面預覽
+
+實際網站畫面。
+
+**互動首頁**
+
+<a href="docs/screenshots/greenwashing-home.png"><img src="docs/screenshots/greenwashing-home.png" alt="互動首頁" width="900"></a>
+
+**角色測驗**
+
+<a href="docs/screenshots/greenwashing-quiz.png"><img src="docs/screenshots/greenwashing-quiz.png" alt="角色測驗" width="900"></a>
+
+<!-- readme-screenshots:end -->
+
 ## 網站架構與核心功能
 
 * **首頁互動（Home & Magnifier）**
